@@ -11,8 +11,10 @@ export function ScrapContact() {
     { label: "résumé (pdf)", href: profile.resume },
   ];
   return (
-    <section id="contact" aria-labelledby="contact-title" className="relative scroll-mt-20 overflow-hidden pb-10 pt-20 md:pt-28">
+    <section aria-labelledby="contact-title" className="relative overflow-hidden pb-10 pt-12 md:pt-16">
       <div className="container-page relative">
+        {/* Jump target for /#contact: lands on the heading with the letter in view */}
+        <span id="contact" aria-hidden className="block scroll-mt-24" />
         <h2 id="contact-title" className="relative z-0 text-right font-black leading-[0.85] tracking-[-0.05em] text-fg-3">
           <span className="block text-[clamp(4rem,13vw,10rem)]">and</span>
           <span className="block text-[clamp(4rem,13vw,10rem)]">that&apos;s</span>

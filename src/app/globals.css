@@ -381,3 +381,6 @@ html, body { overflow-x: clip; }
 :root[data-theme="dark"] .lined {
   background-color: #faf6ee;
 }
+
+/* Corkboard behind the archive cards; a darker cork after dark. */
+:root[data-theme="dark"] .corkboard { background-color: #6b5640; }

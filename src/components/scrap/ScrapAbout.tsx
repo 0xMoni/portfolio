@@ -10,6 +10,7 @@ const idCard = [
   ["at", "CMR Institute of Technology"],
   ["class of", "2028"],
   ["cgpa", education.cgpa],
+  ["off-duty", "basketball, art, trips"],
   ["currently", "open to 2027 internships!"],
 ];
 
@@ -41,6 +42,19 @@ export function ScrapAbout() {
             “most of my projects start because I get annoyed by a problem and decide to build the solution.”
           </p>
           <LoopArrow className="mt-2 hidden w-64 text-fg-3 md:block" />
+
+          <ul className="mt-6 flex flex-wrap gap-3" aria-label="Things I love off the keyboard">
+            {[
+              ["🏀", "basketball", "bg-pink -rotate-3"],
+              ["🎨", "art, always", "bg-butter rotate-2"],
+              ["🧳", "trips to new places", "bg-[#bfe3cf] -rotate-1"],
+            ].map(([e, t, c]) => (
+              <li key={t} className={`wiggle inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-[#231a1e] shadow-[0_3px_0_rgb(0_0_0/0.12)] ${c}`}>
+                <span aria-hidden>{e}</span>
+                {t}
+              </li>
+            ))}
+          </ul>
 
           <Link href="/about" className="font-mono mt-4 inline-block text-sm text-fg underline decoration-pink decoration-2 underline-offset-4 hover:text-berry">
             the longer version →
