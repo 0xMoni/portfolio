@@ -46,7 +46,7 @@ export function ScrapContact() {
           <Heart className="absolute -bottom-4 left-1/2 z-20 size-12 -translate-x-1/2 text-berry" />
           {/* The intern cat, applying on my behalf */}
           <div className="wiggle pointer-events-auto absolute -bottom-12 right-1 z-30 w-24 rotate-6 sm:w-28 md:-right-44 md:bottom-0 md:w-40">
-            <p className="font-hand absolute right-[88%] top-[38%] whitespace-nowrap rounded-2xl bg-[#faf6ee] px-3 py-1 text-xl text-[#231a1e] shadow-md md:-top-16 md:right-auto md:-left-10 md:top-auto md:text-2xl">
+            <p className="font-hand absolute z-10 right-[88%] top-[38%] whitespace-nowrap rounded-2xl bg-[#faf6ee] px-3 py-1 text-xl text-[#231a1e] shadow-md md:-top-16 md:right-auto md:-left-10 md:text-2xl">
               your 2027 intern?
               <span aria-hidden className="absolute -right-1.5 top-1/2 size-4 -translate-y-1/2 rotate-45 bg-[#faf6ee] md:-bottom-2 md:left-12 md:right-auto md:top-auto md:translate-y-0" />
             </p>
