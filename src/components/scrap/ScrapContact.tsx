@@ -12,19 +12,19 @@ export function ScrapContact() {
   return (
     <section id="contact" aria-labelledby="contact-title" className="relative scroll-mt-20 overflow-hidden pb-10 pt-20 md:pt-28">
       <div className="container-page relative">
-        <h2 id="contact-title" className="relative z-20 text-right font-black leading-[0.85] tracking-[-0.05em] text-fg-3">
+        <h2 id="contact-title" className="relative z-0 text-right font-black leading-[0.85] tracking-[-0.05em] text-fg-3">
           <span className="block text-[clamp(4rem,13vw,10rem)]">and</span>
           <span className="block text-[clamp(4rem,13vw,10rem)]">that&apos;s</span>
         </h2>
 
         {/* Envelope + letter */}
-        <div className="relative mx-auto -mt-10 max-w-2xl md:-mt-28">
+        <div className="relative z-10 mx-auto mt-6 max-w-2xl md:-mt-10">
           <div className="lined paper relative z-10 mx-auto w-[92%] -rotate-2 px-6 pb-8 pl-14 pt-8 sm:px-10 sm:pl-16">
             <p className="font-hand text-[1.75rem] leading-[1.85rem] text-fg">
               Thank you so much for taking the time to look through my portfolio! I&apos;m open to 2027 internships in
-              software, backend, AI and data engineering — if you&apos;re interested in working together, I&apos;d love to chat.
+              software, backend, AI and data engineering - if you&apos;re interested in working together, I&apos;d love to chat.
             </p>
-            <p className="font-hand mt-4 text-right text-[1.75rem] text-berry">— Moni ♡</p>
+            <p className="font-hand mt-4 text-right text-[1.75rem] text-berry">- Moni ♡</p>
             <div className="mt-6">
               <CopyEmail email={profile.email} />
             </div>

@@ -66,7 +66,7 @@ export function Flow({ steps, caption, loop, compact }: Props) {
               <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v2.5h-2.5" />
               </svg>
-              Loop over steps {String(loop.to + 1).padStart(2, "0")}–{String(loop.from + 1).padStart(2, "0")}: {loop.label}
+              Loop over steps {String(loop.to + 1).padStart(2, "0")}-{String(loop.from + 1).padStart(2, "0")}: {loop.label}
             </span>
           )}
           {caption && <span className="block">{caption}</span>}

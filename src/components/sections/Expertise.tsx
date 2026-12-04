@@ -8,7 +8,7 @@ const titleOf = (slug: string) => projects.find((p) => p.slug === slug)?.title ?
 export function Expertise() {
   return (
     <section aria-labelledby="skills-title" className="container-page py-16">
-      <SectionHeading id="skills-title" index="02 — Skills" title="Technical expertise">
+      <SectionHeading id="skills-title" index="02 - Skills" title="Technical expertise">
         Grouped by what I use them for. Where a skill has shipped in a project, the project is linked.
       </SectionHeading>
       <div className="mt-12 grid gap-x-10 gap-y-10 md:ml-[12rem] md:grid-cols-2 lg:grid-cols-3">

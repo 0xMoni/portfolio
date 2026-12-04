@@ -47,7 +47,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-dashed border-line-strong bg-bg/85 backdrop-blur-md supports-[backdrop-filter]:bg-bg/75">
       <div className="container-page flex h-16 items-center justify-between">
-        <Link href="/" className="font-hand group inline-flex items-center gap-1 text-[2rem] leading-none text-fg" aria-label="Moni Kumari — home">
+        <Link href="/" className="font-hand group inline-flex items-center gap-1 text-[2rem] leading-none text-fg" aria-label="Moni Kumari - home">
           moni<span className="font-bubble text-xl text-pink-ink transition-transform group-hover:rotate-45" aria-hidden>✶</span>
         </Link>
 

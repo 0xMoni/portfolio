@@ -14,7 +14,7 @@ const serif = Instrument_Serif({ variable: "--font-serif-face", weight: "400", s
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: site.title, template: `%s — ${profile.name}` },
+  title: { default: site.title, template: `%s - ${profile.name}` },
   description: site.description,
   authors: [{ name: profile.name, url: site.url }],
   alternates: { canonical: "/" },

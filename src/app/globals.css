@@ -365,3 +365,25 @@ html.theme-ready header {
 
 /* Tilted tape strips bleed past the edges on purpose; never let them cause sideways scroll. */
 html, body { overflow-x: clip; }
+
+/* Paper stays paper after dark. Anything printed on a slip, a note, a ticket or
+   a sticker sheet keeps light card stock and dark ink in both themes; only the
+   desk underneath goes dark. Re-scoping the tokens means every utility inside
+   (text-fg, border-line, ...) follows automatically. */
+:root[data-theme="dark"] :is(.paper, .lined, .pill) {
+  --bg: #efe8dc;
+  --bg-2: #e6ddcd;
+  --surface: #faf6ee;
+  --fg: #231a1e;
+  --fg-2: #4f4448;
+  --fg-3: #6b5e63;
+  --line: #d9cfbf;
+  --line-strong: #c4b8a6;
+  --accent: #a3264f;
+  --berry: #8a1c3f;
+  --pink-ink: #e2709f;
+  color: var(--fg);
+}
+:root[data-theme="dark"] .lined {
+  background-color: #faf6ee;
+}

@@ -26,12 +26,12 @@ export function ScrapAbout() {
 
           <div className="mt-8 max-w-xl space-y-4 text-[16px] leading-relaxed text-fg-2">
             <p>
-              I like building things that have to survive contact with reality — a subscription app that{" "}
+              I like building things that have to survive contact with reality - a subscription app that{" "}
               <span className="marker text-fg">real students pay for</span>, a query engine checked result-for-result against
               SQLite, an AI pipeline that&apos;s allowed to be wrong because the code around it isn&apos;t.
             </p>
             <p>
-              I live somewhere between backend engineering, database internals, applied AI and developer tools — mostly
+              I live somewhere between backend engineering, database internals, applied AI and developer tools - mostly
               obsessing over how to make software faster, more reliable, and <em className="font-serif text-xl text-fg">honestly</em>{" "}
               measured.
             </p>

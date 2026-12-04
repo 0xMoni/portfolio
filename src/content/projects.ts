@@ -13,8 +13,8 @@ export const projects: Project[] = [
     title: "UniTrack",
     tagline: "Attendance tracking for students, with paid plans and real users.",
     category: "Production SaaS · Full-stack",
-    year: "2025–26",
-    role: "Solo — design, mobile app, web app, backend and payments",
+    year: "2025-26",
+    role: "Solo - design, mobile app, web app, backend and payments",
     problem:
       "College ERP portals show raw attendance percentages but never answer the question students actually have: how many classes can I miss and still clear the threshold? UniTrack pulls attendance from the portal and answers it per subject.",
     stack: ["React Native", "Expo", "TypeScript", "Next.js", "Firebase Auth", "Firestore", "Razorpay", "Gemini API", "Vercel"],
@@ -44,7 +44,7 @@ export const projects: Project[] = [
         id: "problem",
         title: "Problem",
         blocks: [
-          { kind: "p", text: "Attendance rules at Indian engineering colleges are strict — typically 75% per subject — and the ERP portals that report it are slow, hard to use on a phone, and only show a percentage. Working out whether you can skip Thursday's lab means doing arithmetic on every subject, every week." },
+          { kind: "p", text: "Attendance rules at Indian engineering colleges are strict - typically 75% per subject - and the ERP portals that report it are slow, hard to use on a phone, and only show a percentage. Working out whether you can skip Thursday's lab means doing arithmetic on every subject, every week." },
           { kind: "p", text: "UniTrack logs in to the student's ERP, fetches subject-wise attendance, and turns it into decisions: safe to skip, risky, or must attend." },
         ],
       },
@@ -56,7 +56,7 @@ export const projects: Project[] = [
           {
             kind: "code",
             lang: "ts",
-            caption: "lib/utils.ts — the two functions every screen is built on",
+            caption: "lib/utils.ts - the two functions every screen is built on",
             code: `// Classes you can miss and still stay at or above p%
 export function calculateClassesToBunk(a: number, t: number, p: number) {
   return Math.max(0, Math.floor((a * 100) / p - t));
@@ -86,14 +86,14 @@ export function calculateClassesToAttend(a: number, t: number, p: number) {
               { label: "Firestore", detail: "per-user sync" },
             ],
           },
-          { kind: "p", text: "The mobile app (Expo SDK 54) and the web app (Next.js) are separate codebases over a shared Firebase project, so a student's data and plan follow them between phone and laptop. Server-side work — ERP fetching, timetable parsing, payments and admin — lives in Next.js API routes deployed on Vercel." },
+          { kind: "p", text: "The mobile app (Expo SDK 54) and the web app (Next.js) are separate codebases over a shared Firebase project, so a student's data and plan follow them between phone and laptop. Server-side work - ERP fetching, timetable parsing, payments and admin - lives in Next.js API routes deployed on Vercel." },
         ],
       },
       {
         id: "credentials",
         title: "Protecting ERP credentials",
         blocks: [
-          { kind: "p", text: "To refresh attendance the app needs the student's ERP password — a credential that also unlocks grades and personal records. Storing it in plain text in a database was not acceptable." },
+          { kind: "p", text: "To refresh attendance the app needs the student's ERP password - a credential that also unlocks grades and personal records. Storing it in plain text in a database was not acceptable." },
           {
             kind: "list",
             items: [
@@ -124,7 +124,7 @@ export function calculateClassesToAttend(a: number, t: number, p: number) {
         id: "ai-onboarding",
         title: "AI-assisted onboarding",
         blocks: [
-          { kind: "p", text: "Entering a weekly timetable by hand — every subject, every slot — was the step where new users dropped off. Instead, a student photographs their printed timetable and a Next.js route sends it to Gemini, which returns structured JSON that maps onto the subjects already fetched from the ERP." },
+          { kind: "p", text: "Entering a weekly timetable by hand - every subject, every slot - was the step where new users dropped off. Instead, a student photographs their printed timetable and a Next.js route sends it to Gemini, which returns structured JSON that maps onto the subjects already fetched from the ERP." },
           { kind: "p", text: "The route tries several Gemini models in order and falls back when one hits a quota or rate limit, and filters the response so only known subject codes, once per day, make it into the schedule." },
           { kind: "callout", title: "On the onboarding number", text: "The 15-minute → 30-second figure compares Moni's own timing of manual timetable entry against the photo flow. It is an estimate from use, not a controlled study." },
         ],
@@ -136,7 +136,7 @@ export function calculateClassesToAttend(a: number, t: number, p: number) {
           {
             kind: "list",
             items: [
-              "Payment code needs a second path. Client-side success callbacks fail in ordinary ways — app backgrounded, network drop — so the server has to be able to grant what was paid for on its own.",
+              "Payment code needs a second path. Client-side success callbacks fail in ordinary ways - app backgrounded, network drop - so the server has to be able to grant what was paid for on its own.",
               "Free tiers need limits that cost the developer something real. Every refresh hits an ERP portal; three a month on free keeps the service affordable to run.",
               "Students forgive slow; they do not forgive wrong. The bunk calculation is the feature, so it is the code that stays simplest.",
             ],
@@ -170,7 +170,7 @@ export function calculateClassesToAttend(a: number, t: number, p: number) {
     tagline: "A columnar SQL query engine, written from scratch in Python.",
     category: "Systems · Database internals",
     year: "2026",
-    role: "Solo — every layer from the tokeniser to the executor",
+    role: "Solo - every layer from the tokeniser to the executor",
     problem:
       "I wanted to understand why analytical databases are fast rather than just use one. Quarry lexes, parses, plans and executes real SQL over column-oriented storage, with NumPy for array primitives and nothing else.",
     stack: ["Python", "NumPy", "SQL", "SQLite (as test oracle)", "pytest"],
@@ -182,7 +182,7 @@ export function calculateClassesToAttend(a: number, t: number, p: number) {
     ],
     highlights: [
       "Hand-written lexer and recursive-descent parser with precedence climbing.",
-      "Logical planner with projection pushdown — a scan reads only the columns a query touches.",
+      "Logical planner with projection pushdown - a scan reads only the columns a query touches.",
       "Dictionary-encoded strings cut single-key GROUP BY from 731 ms to 53 ms (13.8×).",
       "Differential testing against SQLite caught two real semantic bugs.",
     ],
@@ -192,11 +192,11 @@ export function calculateClassesToAttend(a: number, t: number, p: number) {
         id: "overview",
         title: "Overview",
         blocks: [
-          { kind: "p", text: "Point Quarry at a CSV and run SQL against it — SELECT with expressions, WHERE, GROUP BY, HAVING, ORDER BY and LIMIT, with COUNT, SUM, AVG, MIN and MAX. It ships as a REPL, a one-shot CLI with an --explain mode, and a small library API." },
+          { kind: "p", text: "Point Quarry at a CSV and run SQL against it - SELECT with expressions, WHERE, GROUP BY, HAVING, ORDER BY and LIMIT, with COUNT, SUM, AVG, MIN and MAX. It ships as a REPL, a one-shot CLI with an --explain mode, and a small library API." },
           {
             kind: "code",
             lang: "text",
-            caption: "Real output from the README — 1M-row dataset",
+            caption: "Real output from the README - 1M-row dataset",
             code: `quarry> SELECT region, COUNT(*) AS n, SUM(price * qty) AS revenue
    ...> FROM sales WHERE qty > 2
    ...> GROUP BY region ORDER BY revenue DESC LIMIT 3;
@@ -245,7 +245,7 @@ north   | 155490 | 47011326.3
         blocks: [
           { kind: "p", text: "A row store keeps each record together, which is ideal for fetching or updating one order. Analytical queries do the opposite: they read one or two fields across every row. Storing each column as one contiguous typed array means a scan over price touches only the price array." },
           { kind: "p", text: "Vectorised execution follows from that layout. Evaluating price * qty > 100 over a million rows is three NumPy calls over three arrays, so the Python interpreter is entered once per operator rather than once per row." },
-          { kind: "p", text: "Aggregation folds group keys into dense integer ids and lets np.bincount compute COUNT, SUM and AVG in compiled code. MIN and MAX sort by group id once and use reduceat over the runs — roughly an order of magnitude faster than ufunc.at, the obvious first approach." },
+          { kind: "p", text: "Aggregation folds group keys into dense integer ids and lets np.bincount compute COUNT, SUM and AVG in compiled code. MIN and MAX sort by group id once and use reduceat over the runs - roughly an order of magnitude faster than ufunc.at, the obvious first approach." },
         ],
       },
       {
@@ -259,7 +259,7 @@ north   | 155490 | 47011326.3
             code: `np.unique on a 1,000,000-element object array : 655.7 ms   (5 distinct values)
 np.unique on a 1,000,000-element int64 array  :  21.2 ms`,
           },
-          { kind: "p", text: "Grouping by a string column meant sorting a million Python string objects. The fix was dictionary encoding — the technique Parquet and Arrow use: store each string column as int32 codes plus a dictionary of distinct values. A dictionary column is already factorised, so grouping reuses the codes directly." },
+          { kind: "p", text: "Grouping by a string column meant sorting a million Python string objects. The fix was dictionary encoding - the technique Parquet and Arrow use: store each string column as int32 codes plus a dictionary of distinct values. A dictionary column is already factorised, so grouping reuses the codes directly." },
           {
             kind: "bars",
             title: "GROUP BY execution time, before and after dictionary encoding",
@@ -296,7 +296,7 @@ np.unique on a 1,000,000-element int64 array  :  21.2 ms`,
             ],
             caption: "1M rows (42.8 MB), both engines in memory, SQLite unindexed, median of 5 runs after warm-up. Median speedup 5.0×; 4.5× at 5M rows. Reproduce with benchmarks/benchmark.py.",
           },
-          { kind: "callout", title: "What this does not mean", text: "SQLite is a row store built for transactional work, and it wins COUNT(*) outright by answering from metadata — special-casing that would be benchmark-gaming. Quarry has no indexes, transactions or updates; on OLTP workloads it would lose badly. The gap is an architectural consequence on the workload that favours columns." },
+          { kind: "callout", title: "What this does not mean", text: "SQLite is a row store built for transactional work, and it wins COUNT(*) outright by answering from metadata - special-casing that would be benchmark-gaming. Quarry has no indexes, transactions or updates; on OLTP workloads it would lose badly. The gap is an architectural consequence on the workload that favours columns." },
         ],
       },
       {
@@ -311,7 +311,7 @@ np.unique on a 1,000,000-element int64 array  :  21.2 ms`,
 theirs = [tuple(_normalise(v) for v in row) for row in sqlite.execute(sql)]
 assert mine == theirs, f"divergence on: {sql}"`,
           },
-          { kind: "p", text: "That caught two genuine bugs: ORDER BY on a SELECT alias failing to resolve, and grouped MIN/MAX propagating NaN instead of skipping nulls as SQL requires. It is also what made the dictionary-encoding rewrite — which touched storage, filtering, grouping, sorting and projection — safe to make." },
+          { kind: "p", text: "That caught two genuine bugs: ORDER BY on a SELECT alias failing to resolve, and grouped MIN/MAX propagating NaN instead of skipping nulls as SQL requires. It is also what made the dictionary-encoding rewrite - which touched storage, filtering, grouping, sorting and projection - safe to make." },
         ],
       },
       {
@@ -321,9 +321,9 @@ assert mine == theirs, f"divergence on: {sql}"`,
           {
             kind: "list",
             items: [
-              "No JOIN — single-table queries only. The largest missing piece.",
+              "No JOIN - single-table queries only. The largest missing piece.",
               "No subqueries, CTEs, window functions or UNION.",
-              "DISTINCT is parsed and then ignored rather than rejected — the next thing to fix.",
+              "DISTINCT is parsed and then ignored rather than rejected - the next thing to fix.",
               "NULL is represented as NaN, so NULL = NULL is false rather than unknown.",
               "Read-only by design: no INSERT, UPDATE or DELETE.",
             ],
@@ -331,7 +331,7 @@ assert mine == theirs, f"divergence on: {sql}"`,
         ],
       },
     ],
-    sources: [{ label: "quarry — README and benchmarks/", href: "https://github.com/0xMoni/quarry" }],
+    sources: [{ label: "quarry - README and benchmarks/", href: "https://github.com/0xMoni/quarry" }],
   },
 
   {
@@ -340,10 +340,10 @@ assert mine == theirs, f"divergence on: {sql}"`,
     tagline: "Failed-payment recovery where AI interprets and code authorises.",
     category: "Applied AI · Fintech",
     year: "2026",
-    role: "Solo — shortlisted for Razorpay AI Buildathon technical interviews",
+    role: "Solo - shortlisted for Razorpay AI Buildathon technical interviews",
     problem:
-      "Payments fail for different reasons, and most dunning logic treats them the same. An expired card will never succeed on retry; a revoked mandate is not a technical problem at all. RetryRight lets a language model read the gateway error — and never lets it decide whether money moves.",
-    stack: ["TypeScript", "Vercel AI SDK", "Groq (gpt-oss-120b)", "Zod", "Razorpay API", "Vitest"],
+      "Payments fail for different reasons, and most dunning logic treats them the same. An expired card will never succeed on retry; a revoked mandate is not a technical problem at all. RetryRight lets a language model read the gateway error - and never lets it decide whether money moves.",
+    stack: ["TypeScript", "Vercel AI SDK", "Groq (gpt-oss-120b)", "Zod", "Razorpay API"],
     repo: "https://github.com/0xMoni/retryright",
     metrics: [
       { value: "99.5%", label: "classification accuracy", context: "207 of 208 payments in a seeded synthetic benchmark, Groq gpt-oss-120b." },
@@ -351,7 +351,7 @@ assert mine == theirs, f"divergence on: {sql}"`,
       { value: "1,040 → 145", label: "inference calls", context: "Caching by error text and batch deduplication (29 distinct strings)." },
     ],
     highlights: [
-      "The model returns a class and quoted evidence — nothing else. Seven ordered deterministic gates decide the action.",
+      "The model returns a class and quoted evidence - nothing else. Seven ordered deterministic gates decide the action.",
       "Confidence comes from agreement across five samples, not from asking the model how sure it is.",
       "The executor re-reads live payment state before acting, so stale decisions are abandoned instead of charged.",
       "37 tests, an adversarial suite, ablation, sensitivity analysis and 40-run variance testing.",
@@ -373,7 +373,7 @@ mandate: REVOKED
 rule   : G3_MANDATE_GATE -- automated debit is not authorised
 action : ESCALATE`,
           },
-          { kind: "p", text: "A revoked mandate whose gateway text still reads like a balance problem. All five samples agreed — maximum confidence, completely wrong. The mandate gate blocked the retry anyway, because it checks authorisation state and never consults the classifier. Cost of the model being confidently wrong: ₹0." },
+          { kind: "p", text: "A revoked mandate whose gateway text still reads like a balance problem. All five samples agreed - maximum confidence, completely wrong. The mandate gate blocked the retry anyway, because it checks authorisation state and never consults the classifier. Cost of the model being confidently wrong: ₹0." },
         ],
       },
       {
@@ -413,7 +413,7 @@ action : ESCALATE`,
               ["7", "Budget", "Attempts ranked by value at stake; the rest parked with a reason."],
             ],
           },
-          { kind: "p", text: "Then a second state check at execution time. The state gate stops the system deciding to act on a settled payment; the executor stops it acting on a decision that was right when made and is wrong now — a retry scheduled for tomorrow is authorised long before it runs." },
+          { kind: "p", text: "Then a second state check at execution time. The state gate stops the system deciding to act on a settled payment; the executor stops it acting on a decision that was right when made and is wrong now - a retry scheduled for tomorrow is authorised long before it runs." },
         ],
       },
       {
@@ -433,12 +433,12 @@ action : ESCALATE`,
             items: [
               "Dataset: 208 failed payments generated from a seeded PRNG with known ground truth, so every decision can be scored counterfactually.",
               "Adversarial suite: four hostile cases that must all pass.",
-              "Ablation: ranking purely by amount at stake captures nearly all of the advantage over arrival order — most of the gain is not the model.",
+              "Ablation: ranking purely by amount at stake captures nearly all of the advantage over arrival order - most of the gain is not the model.",
               "Variance: across 40 independently generated batches, the expected-value layer straddles zero at the 5th percentile, so no effect is claimed for it.",
               "Sensitivity: perturbing recovery priors by ±30% uniformly and ±50% per class moves the result by at most 3 points.",
             ],
           },
-          { kind: "p", text: "The original hypothesis — a cost-aware policy keeps more revenue — turned out to be false under an unconstrained budget. The wrong version is recorded in FINDINGS.md and the claim was narrowed rather than tuned until it held." },
+          { kind: "p", text: "The original hypothesis - a cost-aware policy keeps more revenue - turned out to be false under an unconstrained budget. The wrong version is recorded in FINDINGS.md and the claim was narrowed rather than tuned until it held." },
         ],
       },
       {
@@ -458,30 +458,30 @@ action : ESCALATE`,
       },
     ],
     sources: [
-      { label: "retryright — README", href: "https://github.com/0xMoni/retryright" },
-      { label: "FINDINGS.md — full research log", href: "https://github.com/0xMoni/retryright/blob/main/FINDINGS.md" },
+      { label: "retryright - README", href: "https://github.com/0xMoni/retryright" },
+      { label: "FINDINGS.md - full research log", href: "https://github.com/0xMoni/retryright/blob/main/FINDINGS.md" },
     ],
   },
 
   {
     slug: "debug-squad",
     title: "Debug Squad",
-    tagline: "Four AI agents that review Python code — and prove their fixes with real tests.",
+    tagline: "Four AI agents that review Python code - and prove their fixes with real tests.",
     category: "Agentic AI · RAG · Developer tools",
     year: "2026",
     role: "Solo",
     problem:
       "LLM code review tends to sound confident whether or not the fix works. Debug Squad splits review across specialised agents and only calls a fix verified when generated tests actually ran in a sandbox and actually passed.",
-    stack: ["Python", "LangChain", "LCEL", "ChromaDB", "Groq", "Ollama", "Pydantic", "Ruff", "pytest", "Docker", "Streamlit"],
+    stack: ["Python", "LangChain", "LCEL", "ChromaDB", "Groq", "Ollama", "Pydantic", "pytest", "Docker", "Streamlit"],
     repo: "https://github.com/0xMoni/agentic-ai-code-debug",
     metrics: [
-      { value: "4", label: "specialised agents", context: "Bug-Finder, Style/Lint, Fixer, Test-Writer — plus an Explainer." },
+      { value: "4", label: "specialised agents", context: "Bug-Finder, Style/Lint, Fixer, Test-Writer - plus an Explainer." },
       { value: "≤ 3", label: "reflection attempts", context: "Fixer revises from real pytest output; hard-capped." },
       { value: "51", label: "indexed chunks", context: "Six original knowledge documents, 384-dim MiniLM embeddings in ChromaDB." },
     ],
     highlights: [
       "Intent router picks the workflow; only the selected agents are constructed.",
-      "Retrieval is conditional, set by an (intent, agent) policy — and skipped retrievals log a reason.",
+      "Retrieval is conditional, set by an (intent, agent) policy - and skipped retrievals log a reason.",
       "Every LLM call is an LCEL pipeline ending in a Pydantic parser that repairs malformed JSON.",
       "Generated tests run in Docker or a macOS seatbelt sandbox with no network.",
     ],
@@ -519,7 +519,7 @@ action : ESCALATE`,
         blocks: [
           {
             kind: "flow",
-            caption: "Failed tests send the Fixer back with the actual pytest output — at most three times.",
+            caption: "Failed tests send the Fixer back with the actual pytest output - at most three times.",
             loop: { from: 5, to: 3, label: "tests fail → Fixer revises, at most 3 attempts" },
             steps: [
               { label: "User code", detail: "+ request" },
@@ -549,14 +549,14 @@ action : ESCALATE`,
         id: "rag",
         title: "Conditional retrieval",
         blocks: [
-          { kind: "p", text: "Retrieval is decided by a policy table keyed on (intent, agent) — not by the model. Style review pulls Python style notes; debugging pulls exception and edge-case notes; test generation pulls testing principles. Code explanation and the Fixer skip retrieval, because the code or the findings are already the whole input." },
+          { kind: "p", text: "Retrieval is decided by a policy table keyed on (intent, agent) - not by the model. Style review pulls Python style notes; debugging pulls exception and edge-case notes; test generation pulls testing principles. Code explanation and the Fixer skip retrieval, because the code or the findings are already the whole input." },
           {
             kind: "list",
             items: [
               "Six original knowledge documents (~23 KB), chunked on heading boundaries with overlap into 51 chunks.",
               "Embedded locally with ChromaDB's ONNX all-MiniLM-L6-v2 (384 dimensions, no API key).",
               "Stored in a persistent collection with source, title, section and chunk-index metadata; searched by cosine distance, top 3.",
-              "Skipped retrievals carry a reason, and the prompt inspector shows retrieved passages inside the real prompt — or their absence.",
+              "Skipped retrievals carry a reason, and the prompt inspector shows retrieved passages inside the real prompt - or their absence.",
             ],
           },
         ],
@@ -568,7 +568,7 @@ action : ESCALATE`,
           {
             kind: "code",
             lang: "python",
-            caption: "chains/lcel_chains.py — every LLM call goes through this shape",
+            caption: "chains/lcel_chains.py - every LLM call goes through this shape",
             code: `self.prompt = ChatPromptTemplate.from_messages([
     SystemMessagePromptTemplate.from_template(system_prompt),
     HumanMessagePromptTemplate.from_template(user_template),
@@ -577,7 +577,7 @@ self.parser = RepairingPydanticParser(pydantic_object=output_model)
 
 self.chain = self.prompt | self.model | self.parser`,
           },
-          { kind: "p", text: "RepairingPydanticParser subclasses LangChain's PydanticOutputParser and overrides parse_result — not parse — because parse_result is what a Runnable actually calls inside a chain. That puts JSON salvage genuinely inside the pipeline instead of wrapped around it, which matters on small local models that frequently emit malformed JSON." },
+          { kind: "p", text: "RepairingPydanticParser subclasses LangChain's PydanticOutputParser and overrides parse_result - not parse - because parse_result is what a Runnable actually calls inside a chain. That puts JSON salvage genuinely inside the pipeline instead of wrapped around it, which matters on small local models that frequently emit malformed JSON." },
         ],
       },
       {
@@ -587,9 +587,9 @@ self.chain = self.prompt | self.model | self.parser`,
           {
             kind: "list",
             items: [
-              "Tests are written from the original code's intent, not from the Fixer's output — tests derived from the code under test would only confirm it.",
+              "Tests are written from the original code's intent, not from the Fixer's output - tests derived from the code under test would only confirm it.",
               "The same tests re-run on each revision; regenerating them would make a later pass meaningless.",
-              "Verified only when tests executed and passed. Failed after three attempts. Not yet verified when the sandbox could not run — not a pass, and not a failure.",
+              "Verified only when tests executed and passed. Failed after three attempts. Not yet verified when the sandbox could not run - not a pass, and not a failure.",
             ],
           },
         ],
@@ -612,7 +612,7 @@ self.chain = self.prompt | self.model | self.parser`,
     ],
     sources: [
       { label: "agentic-ai-code-debug", href: "https://github.com/0xMoni/agentic-ai-code-debug" },
-      { label: "GUIDE.md — full documentation", href: "https://github.com/0xMoni/agentic-ai-code-debug/blob/main/debug-squad/docs/GUIDE.md" },
+      { label: "GUIDE.md - full documentation", href: "https://github.com/0xMoni/agentic-ai-code-debug/blob/main/debug-squad/docs/GUIDE.md" },
     ],
   },
 
@@ -621,10 +621,10 @@ self.chain = self.prompt | self.model | self.parser`,
     title: "goIRL",
     tagline: "Tech events across India, pulled from six sources every six hours.",
     category: "Data pipelines · Full-stack",
-    year: "2025–26",
-    role: "Solo — schema, ingestion, app and deployment",
+    year: "2025-26",
+    role: "Solo - schema, ingestion, app and deployment",
     problem:
-      "Hackathons and meetups in India are scattered across MLH, Lu.ma, Devfolio, Unstop, Meetup and Commudle, each with its own format. goIRL pulls them into one Postgres table on a schedule and makes them searchable by topic, city and date — and on a map.",
+      "Hackathons and meetups in India are scattered across MLH, Lu.ma, Devfolio, Unstop, Meetup and Commudle, each with its own format. goIRL pulls them into one Postgres table on a schedule and makes them searchable by topic, city and date - and on a map.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "MapLibre GL", "GitHub Actions", "Vercel"],
     repo: "https://github.com/0xMoni/goIRL",
     live: "https://goirl-tau.vercel.app",
@@ -694,13 +694,13 @@ self.chain = self.prompt | self.model | self.parser`,
             width: 2000,
             height: 1083,
             frame: "browser",
-            caption: "Browse view, with past events shown — captured from the live site.",
+            caption: "Browse view, with past events shown - captured from the live site.",
           },
           {
             kind: "list",
             items: [
               "Text search across title, description and organiser, combined with topic, city, mode and vibe filters held in the URL.",
-              "Urgency signals — happening today, this weekend, closing soon — computed from start dates and deadlines.",
+              "Urgency signals - happening today, this weekend, closing soon - computed from start dates and deadlines.",
               "An interactive MapLibre GL map of in-person events with city shortcuts.",
               "Supabase magic-link auth, RSVPs, followed topics for a personalised feed, user-submitted events with admin moderation, and .ics export.",
             ],
@@ -715,14 +715,14 @@ self.chain = self.prompt | self.model | self.parser`,
             kind: "list",
             items: [
               "Move search into Postgres full-text search with a tsvector index as the archive grows.",
-              "Cross-source deduplication — the same hackathon listed on both Devfolio and Lu.ma is currently two rows.",
+              "Cross-source deduplication - the same hackathon listed on both Devfolio and Lu.ma is currently two rows.",
               "Alerting when an ingest step fails or the schedule stops firing, rather than relying on continue-on-error.",
             ],
           },
         ],
       },
     ],
-    sources: [{ label: "goIRL — scripts/, supabase/migrations/, .github/workflows/", href: "https://github.com/0xMoni/goIRL" }],
+    sources: [{ label: "goIRL - scripts/, supabase/migrations/, .github/workflows/", href: "https://github.com/0xMoni/goIRL" }],
   },
 ];
 

@@ -6,7 +6,7 @@ import { education, profile } from "@/content/profile";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Moni Kumari — CSE (Data Science) undergraduate at CMR Institute of Technology, Bengaluru, building production software, database internals and reliable AI systems.",
+  description: "Moni Kumari - CSE (Data Science) undergraduate at CMR Institute of Technology, Bengaluru, building production software, database internals and reliable AI systems.",
   alternates: { canonical: "/about" },
 };
 
@@ -30,7 +30,7 @@ export default function AboutPage() {
             </p>
             <p>
               My interests span backend engineering, database internals, applied AI and developer tools. I&apos;m most
-              interested in how software can be made faster, more reliable and genuinely useful — and in being honest about
+              interested in how software can be made faster, more reliable and genuinely useful - and in being honest about
               where it isn&apos;t yet.
             </p>
             <p>

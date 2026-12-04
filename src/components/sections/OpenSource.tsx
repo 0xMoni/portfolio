@@ -5,7 +5,7 @@ import { TextLink } from "../ui/TextLink";
 export function OpenSource() {
   return (
     <section aria-labelledby="oss-title" className="container-page py-16">
-      <SectionHeading id="oss-title" index="03 — Open source" title="Open-source contributions" />
+      <SectionHeading id="oss-title" index="03 - Open source" title="Open-source contributions" />
       <ul className="mt-10 md:ml-[12rem]">
         {contributions.map((c) => (
           <li key={c.url} className="rounded-lg border border-line p-5 sm:p-6">

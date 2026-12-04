@@ -19,10 +19,10 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
   if (!p) return {};
   const description = `${p.tagline} ${p.problem}`.slice(0, 300);
   return {
-    title: `${p.title} — case study`,
+    title: `${p.title} - case study`,
     description,
     alternates: { canonical: `/work/${p.slug}` },
-    openGraph: { type: "article", url: `/work/${p.slug}`, title: `${p.title} — case study`, description },
+    openGraph: { type: "article", url: `/work/${p.slug}`, title: `${p.title} - case study`, description },
   };
 }
 

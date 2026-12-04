@@ -6,7 +6,7 @@ export function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-title" className="container-page scroll-mt-20 py-20">
       <div className="rounded-xl border border-line bg-bg-2 px-6 py-12 sm:px-12 sm:py-16">
-        <p className="eyebrow">06 — Contact</p>
+        <p className="eyebrow">06 - Contact</p>
         <h2 id="contact-title" className="mt-4 max-w-[20ch] text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
           Let&apos;s build something meaningful.
         </h2>

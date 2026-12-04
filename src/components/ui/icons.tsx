@@ -1,6 +1,6 @@
 import type { SVGProps } from "react";
 
-/** Small inline icons — four glyphs don't justify an icon library. */
+/** Small inline icons - four glyphs don't justify an icon library. */
 type P = SVGProps<SVGSVGElement>;
 const base = {
   width: 16,

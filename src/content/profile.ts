@@ -2,7 +2,7 @@ import type { ArchiveProject } from "./types.ts";
 
 export const site = {
   url: "https://monikumari.vercel.app",
-  title: "Moni Kumari — Software Engineering & Applied AI",
+  title: "Moni Kumari - Software Engineering & Applied AI",
   description:
     "Computer Science (Data Science) undergraduate building production software, reliable AI systems, a database engine and developer tools. Open to 2027 internships.",
 };
@@ -11,7 +11,7 @@ export const profile = {
   name: "Moni Kumari",
   shortBio:
     "CSE (Data Science) undergraduate at CMR Institute of Technology, Bengaluru, graduating 2028. I build software products, reliable AI systems, developer tools and data infrastructure.",
-  availability: "Open to 2027 internships — software, backend, AI and data engineering",
+  availability: "Open to 2027 internships - software, backend, AI and data engineering",
   location: "Bengaluru, India",
   email: "monik.work07@gmail.com",
   photo: "/moni.jpeg",
@@ -28,8 +28,8 @@ export const profile = {
 export const education = {
   school: "CMR Institute of Technology, Bengaluru",
   degree: "B.E. Computer Science & Engineering (Data Science)",
-  years: "2024 – 2028",
-  cgpa: "8.86 / 10",
+  years: "2024 - 2028",
+  cgpa: "8.75 / 10",
 };
 
 export type Achievement = { title: string; detail: string; year: string; link?: string };
@@ -48,7 +48,7 @@ export const achievements: Achievement[] = [
   },
   {
     title: "INNOVATEX 4.0, Presidency University",
-    detail: "Built two working prototypes — LitterLens and Syntrix — within the nine-hour hackathon. Team of two.",
+    detail: "Built two working prototypes - LitterLens and Syntrix - within the nine-hour hackathon. Team of two.",
     year: "2026",
   },
   {
@@ -141,10 +141,9 @@ export const skills: SkillGroup[] = [
     name: "Tooling & practice",
     items: [
       { name: "Git & GitHub Actions", usedIn: ["goirl"] },
-      { name: "pytest · Vitest", usedIn: ["quarry", "debug-squad", "retryright"] },
-      { name: "Differential & adversarial testing", usedIn: ["quarry", "retryright"] },
+      { name: "pytest", usedIn: ["quarry", "debug-squad"] },
       { name: "Docker", usedIn: ["debug-squad"] },
-      { name: "Ruff · Pydantic · Streamlit", usedIn: ["debug-squad"] },
+      { name: "Pydantic · Streamlit", usedIn: ["debug-squad"] },
       { name: "Vercel", usedIn: ["unitrack", "goirl"] },
       { name: "Postman" },
     ],
@@ -186,7 +185,7 @@ export const archive: ArchiveProject[] = [
   {
     title: "Fridge2Plate",
     year: "2026",
-    description: "Suggests recipes from the ingredients you already have — a mobile app backed by Firebase and Cloud Functions.",
+    description: "Suggests recipes from the ingredients you already have - a mobile app backed by Firebase and Cloud Functions.",
     stack: ["TypeScript", "Firebase", "Cloud Functions"],
     repo: "https://github.com/0xMoni/Fridge2Plate",
   },

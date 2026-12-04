@@ -96,18 +96,6 @@ export function MemeWall() {
             </div>
           </Frame>
 
-          {/* 4. Drake-style */}
-          <Frame className="rotate-1" note="quarry">
-            <div className="grid grid-cols-[5rem_1fr] border-2 border-fg text-fg">
-              <div className="grid place-items-center border-b-2 border-r-2 border-fg bg-[#f6d6c4] text-5xl" aria-hidden>🙅‍♀️</div>
-              <p className="grid items-center border-b-2 border-fg p-4 text-[15px] font-semibold">using SQLite like a normal person</p>
-              <div className="grid place-items-center border-r-2 border-fg bg-[#f6d6c4] text-5xl" aria-hidden>💁‍♀️</div>
-              <p className="grid items-center p-4 text-[15px] font-semibold">
-                writing my own columnar query engine that&apos;s 5× faster (median) on analytics
-              </p>
-            </div>
-          </Frame>
-
           {/* 5. Expectation vs reality */}
           <Frame className="-rotate-2" note="retryright, real eval">
             <div className="grid grid-cols-2 text-center text-fg">
@@ -146,28 +134,6 @@ export function MemeWall() {
             </div>
           </Frame>
 
-          {/* 7. Galaxy brain */}
-          <Frame className="-rotate-1" note="debug squad">
-            <ol className="divide-y-2 divide-fg border-2 border-fg text-fg">
-              {[
-                ["🧠", "console.log(\"here\")"],
-                ["🧠✨", "console.log(\"here 2\")"],
-                ["🌟🧠🌟", "four AI agents that review your code"],
-                ["🌌🧠🌌", "…and make them actually run the tests in a sandbox"],
-              ].map(([e, t], i) => (
-                <li key={t} className="grid grid-cols-[5.5rem_1fr] items-stretch">
-                  <span
-                    className="grid place-items-center whitespace-nowrap border-r-2 border-fg py-3 text-xl"
-                    style={{ background: ["#f3ece2", "#efd9ea", "#d9cff2", "#1d1719"][i] }}
-                    aria-hidden
-                  >
-                    {e}
-                  </span>
-                  <span className={`p-3 text-[14px] font-semibold ${i === 2 ? "font-mono" : ""}`}>{t}</span>
-                </li>
-              ))}
-            </ol>
-          </Frame>
         </div>
       </div>
     </section>

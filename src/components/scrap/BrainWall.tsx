@@ -167,8 +167,8 @@ export function BrainWall() {
             selected <span className="text-fg">works</span>
           </h2>
           <p className="mx-auto mt-5 max-w-lg text-fg-2">
-            Five big ones with full write-ups — how they&apos;re built, how they were tested, and what they still can&apos;t
-            do — plus the side quests. Pull a thread.
+            Five big ones with full write-ups - how they&apos;re built, how they were tested, and what they still can&apos;t
+            do - plus the side quests. Pull a thread.
           </p>
           <Star className="twinkle absolute left-[6%] top-2 hidden size-12 text-butter md:block" />
           <Sparkle className="twinkle absolute right-[8%] top-10 hidden size-9 text-lilac md:block" />
@@ -253,8 +253,8 @@ export function BrainWall() {
               sizes="288px"
               className="h-auto w-full"
             />
-            <p className="font-hand absolute -right-4 bottom-10 rotate-6 text-2xl text-fg md:-right-40 md:bottom-24 md:text-3xl">
-              ← me, thinking about databases
+            <p className="font-hand mt-3 text-center text-2xl text-fg md:absolute md:left-full md:top-[16%] md:ml-6 md:mt-0 md:w-56 md:-rotate-3 md:text-left md:text-3xl md:leading-tight">
+              <span className="hidden md:inline">← </span>me, thinking about databases
             </p>
           </div>
         </div>

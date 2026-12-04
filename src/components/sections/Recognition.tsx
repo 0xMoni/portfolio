@@ -5,7 +5,7 @@ import { SectionHeading } from "../ui/SectionHeading";
 export function Recognition() {
   return (
     <section aria-labelledby="ach-title" className="container-page py-16">
-      <SectionHeading id="ach-title" index="04 — Record" title="Achievements & education" />
+      <SectionHeading id="ach-title" index="04 - Record" title="Achievements & education" />
       <div className="mt-10 grid gap-12 md:ml-[12rem] lg:grid-cols-[1.4fr_1fr]">
         <div>
           <h3 className="border-b border-line pb-2 font-mono text-xs text-fg-3">Hackathons & recognition</h3>

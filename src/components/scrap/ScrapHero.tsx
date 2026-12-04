@@ -39,14 +39,14 @@ export function ScrapHero() {
           </h1>
 
           {/* Cutout photo */}
-          <div className="pointer-events-none relative z-10 mx-auto -mt-[9vw] w-[min(38vw,270px)] -rotate-2 md:-mt-[13rem]">
+          <div className="pointer-events-none relative z-10 mx-auto -mt-[9vw] w-[min(31vw,220px)] -rotate-2 md:-mt-[13rem]">
             <Image
               src="/moni-full.png"
               alt={`Cut-out photo of ${profile.name} in a blue saree`}
-              width={649}
+              width={529}
               height={1609}
               priority
-              sizes="(min-width: 768px) 270px, 44vw"
+              sizes="(min-width: 768px) 220px, 31vw"
               className="h-auto w-full drop-shadow-[0_18px_24px_rgb(60_30_40/0.25)]"
             />
           </div>
@@ -93,7 +93,7 @@ export function ScrapHero() {
             </p>
             <p className="text-[15px] leading-relaxed text-fg-2">
               Software, backend, AI & data engineering. 
-              CSE (Data Science) at CMR Institute of Technology, Bengaluru — class of 2028. I&apos;ve shipped a paid product
+              CSE (Data Science) at CMR Institute of Technology, Bengaluru - class of 2028. I&apos;ve shipped a paid product
               to real students, written a SQL engine from scratch, and built AI systems that get{" "}
               <span className="marker text-fg">measured before they&apos;re trusted</span>.
             </p>
