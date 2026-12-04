@@ -56,25 +56,6 @@ export function MemeWall() {
             </div>
           </Frame>
 
-          {/* 2. Six seven */}
-          <Frame className="rotate-2" note="the numbers don't lie 🤲">
-            <div className="bg-[#1d1719] px-5 py-8 text-center text-[#fbf8f2]">
-              <p className="font-mono text-[11px] uppercase tracking-[0.2em] opacity-70">things in my projects:</p>
-              <div className="mt-5 flex items-end justify-center gap-8" aria-hidden>
-                <div className="six-seven-a">
-                  <p className="font-bubble text-7xl leading-none text-pink">6</p>
-                  <p className="mt-2 text-xs opacity-80">event sources<br />in goIRL</p>
-                </div>
-                <div className="six-seven-b">
-                  <p className="font-bubble text-7xl leading-none text-butter">7</p>
-                  <p className="mt-2 text-xs opacity-80">policy gates<br />in RetryRight</p>
-                </div>
-              </div>
-              <p className="sr-only">Six event sources in goIRL, seven policy gates in RetryRight.</p>
-              <p className="font-bubble mt-6 text-3xl">six… seven 🤲</p>
-            </div>
-          </Frame>
-
           {/* 3. Red card cat */}
           <Frame className="-rotate-1" note="retryright, gate G3">
             <div className="relative bg-surface px-3 pt-3">
@@ -109,41 +90,6 @@ export function MemeWall() {
               />
               <Caption className="top-2">me, CEO of</Caption>
               <Caption className="bottom-2">20+ users</Caption>
-            </div>
-          </Frame>
-
-          {/* 5. Expectation vs reality */}
-          <Frame className="-rotate-2" note="retryright, real eval">
-            <div className="grid grid-cols-2 text-center text-fg">
-              <div className="border-r-2 border-dashed border-line-strong p-3">
-                <p className="label-strip text-xs">expectation</p>
-                <p className="font-bubble mt-3 text-4xl text-pink-ink">100%</p>
-                <p className="mt-1 text-[13px]">the AI is always right</p>
-              </div>
-              <div className="p-3">
-                <p className="label-strip text-xs">reality</p>
-                <p className="font-bubble mt-3 text-4xl text-fg">99.5%</p>
-                <p className="mt-1 text-[13px]">…and the code caught the other 0.5% anyway</p>
-              </div>
-            </div>
-          </Frame>
-
-          {/* Sad hamster */}
-          <Frame className="rotate-2" note="goirl, july 2026">
-            <div className="bg-surface px-3 pt-3">
-              <p className="text-[15px] font-semibold leading-snug text-fg">
-                github: <span className="text-fg-2">&ldquo;no commits in 60 days, so I turned off your scheduled workflow&rdquo;</span>
-                <br />
-                my event scraper, silently:
-              </p>
-              <Image
-                src="/memes/sad-hamster.webp"
-                alt="A sad hamster with huge glossy eyes and a pink bow"
-                width={627}
-                height={720}
-                sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw"
-                className="mt-3 h-auto w-full"
-              />
             </div>
           </Frame>
 

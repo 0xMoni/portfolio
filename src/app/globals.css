@@ -335,12 +335,6 @@ html.theme-ready header {
 @keyframes marquee { to { transform: translateX(-50%); } }
 .marquee { animation: marquee 28s linear infinite; }
 
-/* The six-seven hands: one up, one down, swap. */
-@keyframes weigh-a { 0%, 100% { transform: translateY(-10px); } 50% { transform: translateY(10px); } }
-@keyframes weigh-b { 0%, 100% { transform: translateY(10px); } 50% { transform: translateY(-10px); } }
-.six-seven-a { animation: weigh-a 0.9s ease-in-out infinite; }
-.six-seven-b { animation: weigh-b 0.9s ease-in-out infinite; }
-
 .trail-spark {
   position: fixed;
   z-index: 80;

@@ -15,7 +15,7 @@ export default function Home() {
       <Marquee tone="ink" tilt="rotate-1" items={["hello!", "about me", "class of 2028", "cgpa 8.75", "professional bug finder", "glue stick enthusiast"]} />
       <ScrapAbout />
       <ScrapSkills />
-      <Marquee tone="butter" items={["memes", "but make it engineering", "every one is true", "sadly", "six seven"]} />
+      <Marquee tone="butter" items={["memes", "but make it engineering", "every one is true", "sadly", "cat tax"]} />
       <MemeWall />
       <ScrapWins />
       <ScrapContact />
