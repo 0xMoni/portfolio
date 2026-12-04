@@ -45,7 +45,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
       <header className="mt-8 grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
         <div>
           <p className="eyebrow">{project.category}</p>
-          <h1 className="mt-3 text-4xl font-semibold tracking-tight text-fg sm:text-5xl">{project.title}</h1>
+          <h1 className="font-bubble mt-3 -rotate-1 text-6xl leading-[0.9] text-pink sm:text-8xl">{project.title}</h1>
           <p className="mt-4 text-xl leading-snug text-fg">{project.tagline}</p>
           <p className="mt-4 max-w-prose leading-relaxed text-fg-2">{project.problem}</p>
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
@@ -91,7 +91,7 @@ export default async function CaseStudy({ params }: PageProps<"/work/[slug]">) {
         <div className="prose-cs min-w-0 max-w-[46rem]">
           {project.sections.map((s) => (
             <section key={s.id} aria-labelledby={s.id} className="mb-16">
-              <h2 id={s.id} className="mb-5 scroll-mt-24 text-xl font-semibold tracking-tight text-fg sm:text-2xl">
+              <h2 id={s.id} className="font-serif mb-5 scroll-mt-24 text-3xl italic leading-tight text-fg sm:text-4xl">
                 {s.title}
               </h2>
               <Blocks blocks={s.blocks} />

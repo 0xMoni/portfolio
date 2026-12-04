@@ -16,7 +16,7 @@ export default function AboutPage() {
       <div className="grid gap-12 lg:grid-cols-[1fr_18rem] lg:gap-20">
         <div className="max-w-2xl">
           <p className="eyebrow">About</p>
-          <h1 className="mt-4 text-4xl font-semibold tracking-tight text-fg sm:text-5xl">Hi, I&apos;m Moni.</h1>
+          <h1 className="mt-4 flex flex-wrap items-baseline gap-x-4"><span className="label-strip -rotate-2 text-5xl sm:text-6xl">hi!</span><span className="font-hand -rotate-2 text-6xl text-berry sm:text-7xl">I&apos;m Moni.</span></h1>
           <div className="mt-8 space-y-5 text-lg leading-relaxed text-fg-2">
             <p>
               I&apos;m a Computer Science &amp; Engineering (Data Science) undergraduate at CMR Institute of Technology,

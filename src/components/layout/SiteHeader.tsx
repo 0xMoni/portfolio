@@ -40,15 +40,15 @@ export function SiteHeader() {
   }, [open]);
 
   const linkCls = (active: boolean) =>
-    `rounded-md px-3 py-2 text-sm transition-colors ${
+    `rounded-md px-3 py-2 font-mono text-[13px] lowercase tracking-wide transition-colors ${
       active ? "text-fg" : "text-fg-2 hover:text-fg"
     }`;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur-md supports-[backdrop-filter]:bg-bg/70">
-      <div className="container-page flex h-14 items-center justify-between">
-        <Link href="/" className="text-[15px] font-semibold tracking-tight text-fg" aria-label="Moni Kumari — home">
-          Moni Kumari
+    <header className="sticky top-0 z-40 border-b border-dashed border-line-strong bg-bg/85 backdrop-blur-md supports-[backdrop-filter]:bg-bg/75">
+      <div className="container-page flex h-16 items-center justify-between">
+        <Link href="/" className="font-hand group inline-flex items-center gap-1 text-[2rem] leading-none text-fg" aria-label="Moni Kumari — home">
+          moni<span className="font-bubble text-xl text-pink-ink transition-transform group-hover:rotate-45" aria-hidden>✶</span>
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
@@ -68,7 +68,7 @@ export function SiteHeader() {
             href={profile.resume}
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-2 inline-flex h-8 items-center rounded-md border border-line-strong px-3 text-sm text-fg transition-colors hover:border-fg-3 hover:bg-bg-2"
+            className="font-bubble ml-2 inline-flex h-9 -rotate-3 items-center rounded-full bg-pink px-4 text-[15px] text-[#231a1e] shadow-[0_4px_0_rgb(0_0_0/0.15)] transition-transform hover:rotate-0 hover:scale-105"
           >
             Résumé<span className="sr-only"> (PDF, opens in a new tab)</span>
           </a>

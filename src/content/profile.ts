@@ -66,6 +66,8 @@ export type Contribution = {
   url: string;
   status: "Merged";
   date: string;
+  /** From the GitHub PR page. */
+  stats: { files: number; additions: number; deletions: number };
   summary: string;
 };
 
@@ -78,6 +80,7 @@ export const contributions: Contribution[] = [
     url: "https://github.com/The-Boring-Education/TBE-Web/pull/1113",
     status: "Merged",
     date: "July 2026",
+    stats: { files: 3, additions: 3, deletions: 13 },
     summary:
       "GamificationCard read user state from context, so its userId prop was silently ignored by every caller. Removed the dead prop and cleaned up its call sites in a TypeScript/Next.js Turborepo monorepo; verified with the full 18-task build and type check before review.",
   },

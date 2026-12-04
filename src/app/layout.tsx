@@ -1,12 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Bagel_Fat_One, Geist, Geist_Mono, Instrument_Serif, Reenie_Beanie } from "next/font/google";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { CursorTrail, EasterEggs } from "@/components/scrap/Fun";
 import { profile, site } from "@/content/profile";
 import "./globals.css";
 
 const sans = Geist({ variable: "--font-geist-sans", subsets: ["latin"], display: "swap" });
 const mono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], display: "swap" });
+const bubble = Bagel_Fat_One({ variable: "--font-bubble-face", weight: "400", subsets: ["latin"], display: "swap" });
+const hand = Reenie_Beanie({ variable: "--font-hand-face", weight: "400", subsets: ["latin"], display: "swap" });
+const serif = Instrument_Serif({ variable: "--font-serif-face", weight: "400", style: ["normal", "italic"], subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -27,8 +31,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fafaf9" },
-    { media: "(prefers-color-scheme: dark)", color: "#0c0c0e" },
+    { media: "(prefers-color-scheme: light)", color: "#efe8dc" },
+    { media: "(prefers-color-scheme: dark)", color: "#1b1518" },
   ],
 };
 
@@ -52,7 +56,7 @@ const personJsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="dark" className={`${sans.variable} ${mono.variable} antialiased`} suppressHydrationWarning>
+    <html lang="en" data-theme="dark" className={`${sans.variable} ${mono.variable} ${bubble.variable} ${hand.variable} ${serif.variable} antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
@@ -66,6 +70,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {children}
         </main>
         <SiteFooter />
+        <CursorTrail />
+        <EasterEggs />
       </body>
     </html>
   );

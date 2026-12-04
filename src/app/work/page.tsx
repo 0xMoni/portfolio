@@ -14,7 +14,7 @@ export default function WorkPage() {
   return (
     <div className="container-page pt-16 sm:pt-20">
       <p className="eyebrow">Work</p>
-      <h1 className="mt-4 max-w-[22ch] text-4xl font-semibold tracking-tight text-fg sm:text-5xl">
+      <h1 className="font-bubble mt-4 max-w-[18ch] text-5xl leading-[0.95] text-fg sm:text-7xl">
         Products, systems and experiments.
       </h1>
       <p className="mt-4 max-w-2xl leading-relaxed text-fg-2">
@@ -50,7 +50,7 @@ export default function WorkPage() {
           {archive.map((a) => (
             <li key={a.title} className="flex flex-col bg-bg p-5">
               <div className="flex items-baseline justify-between gap-4">
-                <h3 className="font-medium text-fg">{a.title}</h3>
+                <h3 className="font-black uppercase tracking-tight text-fg">{a.title}</h3>
                 <span className="font-mono text-xs text-fg-3">{a.year}</span>
               </div>
               {a.context && <p className="mt-1 font-mono text-xs text-fg-3">{a.context}</p>}

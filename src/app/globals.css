@@ -8,32 +8,48 @@
    --------------------------------------------------------------------------- */
 
 :root {
-  --bg: #fafaf9;
-  --bg-2: #f3f3f1;
-  --surface: #ffffff;
-  --fg: #18181b;
-  --fg-2: #52525b;
-  --fg-3: #67676f;
-  --line: #e4e4e7;
-  --line-strong: #d4d4d8;
-  --accent: #0d6b78;
-  --accent-soft: #0d6b7814;
-  --code-bg: #f3f3f1;
+  /* Scrapbook paper. Pink is the loud colour; berry is the readable one. */
+  --bg: #efe8dc;
+  --bg-2: #e6ddcd;
+  --surface: #faf6ee;
+  --fg: #231a1e;
+  --fg-2: #4f4448;
+  --fg-3: #6b5e63;
+  --line: #d9cfbf;
+  --line-strong: #c4b8a6;
+  --accent: #a3264f;
+  --accent-soft: #a3264f14;
+  --code-bg: #e6ddcd;
+  --pink: #f29cc0;
+  --pink-ink: #e2709f;
+  --berry: #8a1c3f;
+  --lilac: #c9b6e4;
+  --butter: #f6e7a8;
+  --tape: #f3e3b3cc;
+  --paper-grain: 0.07;
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --bg: #0c0c0e;
-  --bg-2: #121214;
-  --surface: #18181b;
-  --fg: #f4f4f5;
-  --fg-2: #a1a1aa;
-  --fg-3: #8b8b94;
-  --line: #26262a;
-  --line-strong: #34343a;
-  --accent: #7cc7d3;
-  --accent-soft: #7cc7d31a;
-  --code-bg: #121214;
+  /* Same scrapbook, after hours: dark card stock, the pink turned up. */
+  --bg: #1b1518;
+  --bg-2: #241c20;
+  --surface: #2b2226;
+  --fg: #f6ede6;
+  --fg-2: #cdbfc4;
+  --fg-3: #ab9ca2;
+  --line: #3a2e33;
+  --line-strong: #4b3c42;
+  --accent: #f7a8c8;
+  --accent-soft: #f7a8c81a;
+  --code-bg: #241c20;
+  --pink: #f29cc0;
+  --pink-ink: #f7a8c8;
+  --berry: #f7a8c8;
+  --lilac: #8f7bb0;
+  --butter: #e8d58a;
+  --tape: #e8d58a99;
+  --paper-grain: 0.12;
   color-scheme: dark;
 }
 
@@ -50,6 +66,14 @@
   --color-accent-soft: var(--accent-soft);
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-bubble: var(--font-bubble-face), ui-rounded, system-ui, sans-serif;
+  --font-hand: var(--font-hand-face), "Bradley Hand", cursive;
+  --font-serif: var(--font-serif-face), Georgia, serif;
+  --color-pink: var(--pink);
+  --color-pink-ink: var(--pink-ink);
+  --color-berry: var(--berry);
+  --color-lilac: var(--lilac);
+  --color-butter: var(--butter);
 }
 
 html {
@@ -59,7 +83,10 @@ html {
 }
 
 body {
-  background: var(--bg);
+  background-color: var(--bg);
+  /* Paper grain: an SVG noise tile, light enough to read over. */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .15 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+  background-blend-mode: multiply;
   color: var(--fg);
   font-family: var(--font-sans);
   font-feature-settings: "ss01", "cv11";
@@ -185,3 +212,156 @@ html.theme-ready header {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Scrapbook pieces
+   --------------------------------------------------------------------------- */
+
+:root[data-theme="dark"] body {
+  background-blend-mode: soft-light;
+}
+
+.font-bubble { font-family: var(--font-bubble); letter-spacing: -0.01em; }
+.font-hand { font-family: var(--font-hand); }
+.font-serif { font-family: var(--font-serif); }
+
+/* A slip of paper: off-white, a soft lift, a hint of edge. */
+.paper {
+  background: var(--surface);
+  box-shadow: 0 1px 0 rgb(0 0 0 / 0.04), 0 10px 24px -12px rgb(60 30 40 / 0.35);
+}
+:root[data-theme="dark"] .paper {
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.03), 0 14px 30px -14px rgb(0 0 0 / 0.8);
+}
+
+/* Lined notebook paper. */
+.lined {
+  background-color: var(--surface);
+  background-image:
+    linear-gradient(90deg, transparent 2.6rem, #e88aa966 2.6rem, #e88aa966 calc(2.6rem + 1px), transparent calc(2.6rem + 1px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent 1.85rem, #8fb3d955 1.85rem, #8fb3d955 calc(1.85rem + 1px));
+}
+
+/* Masking tape. Place with absolute positioning on a relative parent. */
+.tape {
+  position: absolute;
+  width: 6.5rem;
+  height: 1.6rem;
+  background: var(--tape);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.08);
+  -webkit-mask: linear-gradient(90deg, transparent 0 3px, #000 3px calc(100% - 3px), transparent calc(100% - 3px)),
+    repeating-linear-gradient(0deg, #000 0 4px, transparent 4px 5px);
+  -webkit-mask-composite: source-over;
+  z-index: 2;
+}
+
+/* Rounded white pill, like a stat bubble on a phone screen. */
+.pill {
+  background: var(--surface);
+  border-radius: 999px;
+  box-shadow: 0 6px 18px -10px rgb(60 30 40 / 0.45);
+}
+
+/* Highlighter swipe behind a word. */
+.marker {
+  background: linear-gradient(transparent 52%, color-mix(in srgb, var(--pink) 70%, transparent) 52% 88%, transparent 88%);
+  padding-inline: 0.1em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Black label strip, like the "meet the" / "hello!" tags. */
+.label-strip {
+  display: inline-block;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.05em 0.35em 0.12em;
+  font-weight: 800;
+  line-height: 1.05;
+}
+
+/* Hand-drawn outline around a word. */
+.scribble-ring {
+  position: relative;
+  display: inline-block;
+}
+.scribble-ring::after {
+  content: "";
+  position: absolute;
+  inset: -0.35em -0.6em;
+  border: 2px solid currentColor;
+  border-radius: 50% 46% 52% 44% / 56% 50% 48% 52%;
+  transform: rotate(-3deg);
+  pointer-events: none;
+}
+
+/* Cards tilt a little and straighten on hover. */
+.tilt {
+  transition: transform 260ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 260ms ease;
+}
+.tilt:hover,
+.tilt:focus-within {
+  transform: rotate(0deg) translateY(-4px) !important;
+}
+
+@keyframes twinkle {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.12) rotate(12deg); }
+}
+.twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); }
+  50% { transform: translateY(-6px) rotate(var(--r, 0deg)); }
+}
+.bob { animation: bob 5s ease-in-out infinite; }
+
+/* The second line of the name sits over the photo; multiply lets the halftone show through on paper. */
+.hero-overlap { opacity: 0.86; }
+:root[data-theme="dark"] .hero-overlap { mix-blend-mode: normal; opacity: 0.85; }
+
+/* ---------------------------------------------------------------------------
+   Going wild
+   --------------------------------------------------------------------------- */
+
+.meme-caption {
+  font-family: Impact, "Anton", "Arial Narrow Bold", sans-serif;
+  -webkit-text-stroke: 1.5px #000;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 0 #000;
+  letter-spacing: 0.01em;
+}
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { animation: marquee 28s linear infinite; }
+
+/* The six-seven hands: one up, one down, swap. */
+@keyframes weigh-a { 0%, 100% { transform: translateY(-10px); } 50% { transform: translateY(10px); } }
+@keyframes weigh-b { 0%, 100% { transform: translateY(10px); } 50% { transform: translateY(-10px); } }
+.six-seven-a { animation: weigh-a 0.9s ease-in-out infinite; }
+.six-seven-b { animation: weigh-b 0.9s ease-in-out infinite; }
+
+.trail-spark {
+  position: fixed;
+  z-index: 80;
+  pointer-events: none;
+  font-size: 16px;
+  transform: translate(-50%, -50%);
+  animation: spark-fall 800ms ease-out forwards;
+}
+@keyframes spark-fall {
+  to { opacity: 0; transform: translate(calc(-50% + var(--dx)), 30px) rotate(90deg) scale(0.4); }
+}
+
+@keyframes wizard-pop {
+  from { transform: translateY(120%) rotate(-10deg); }
+  to { transform: translateY(0) rotate(3deg); }
+}
+.wizard-pop { animation: wizard-pop 500ms cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+
+/* Wiggle a sticker on hover. */
+@keyframes wiggle { 0%, 100% { rotate: 0deg; } 25% { rotate: -6deg; } 75% { rotate: 6deg; } }
+.wiggle:hover { animation: wiggle 400ms ease-in-out; }
+
+/* Tilted tape strips bleed past the edges on purpose; never let them cause sideways scroll. */
+html, body { overflow-x: clip; }
