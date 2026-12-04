@@ -228,33 +228,18 @@ export function BrainWall() {
 
           {/* The head the threads come from */}
           <div className="relative z-20 mx-auto mt-16 w-56 md:mt-40 md:w-72">
-            <span ref={head} className="absolute left-[47%] top-[9%] size-2" aria-hidden />
-            {/* Electrode stickers, very scientific */}
-            {[
-              [30, 8, -12],
-              [44, 4, 8],
-              [58, 7, -4],
-              [38, 14, 15],
-              [52, 13, -9],
-              [64, 15, 6],
-            ].map(([l, t, r], k) => (
-              <span
-                key={k}
-                aria-hidden
-                className="absolute z-10 size-3.5 bg-white shadow-[0_1px_2px_rgb(0_0_0/0.3)]"
-                style={{ left: `${l}%`, top: `${t}%`, transform: `rotate(${r}deg)` }}
-              />
-            ))}
+            {/* Threads start at the loading spinner on the cat's head */}
+            <span ref={head} className="absolute left-[29%] top-[17%] size-2" aria-hidden />
             <Image
-              src="/moni-cutout.png"
-              alt=""
-              width={656}
-              height={897}
+              src="/brain-cat.png"
+              alt="A cat with a loading spinner on its head"
+              width={635}
+              height={640}
               sizes="288px"
               className="h-auto w-full"
             />
             <p className="font-hand mt-3 text-center text-2xl text-fg md:absolute md:left-full md:top-[16%] md:ml-6 md:mt-0 md:w-56 md:-rotate-3 md:text-left md:text-3xl md:leading-tight">
-              <span className="hidden md:inline">← </span>me, thinking about databases
+              <span className="hidden md:inline">← </span>my brain, loading…
             </p>
           </div>
         </div>

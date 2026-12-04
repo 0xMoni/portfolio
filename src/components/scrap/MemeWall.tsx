@@ -96,6 +96,22 @@ export function MemeWall() {
             </div>
           </Frame>
 
+          {/* Throne kitten */}
+          <Frame className="rotate-1" note="unitrack">
+            <div className="relative overflow-hidden bg-black">
+              <Image
+                src="/memes/throne-kitten.webp"
+                alt="A tiny white kitten with a pink bow sitting on a giant demonic throne"
+                width={720}
+                height={701}
+                sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw"
+                className="aspect-square w-full object-cover"
+              />
+              <Caption className="top-2">me, CEO of</Caption>
+              <Caption className="bottom-2">20+ users</Caption>
+            </div>
+          </Frame>
+
           {/* 5. Expectation vs reality */}
           <Frame className="-rotate-2" note="retryright, real eval">
             <div className="grid grid-cols-2 text-center text-fg">
@@ -109,6 +125,25 @@ export function MemeWall() {
                 <p className="font-bubble mt-3 text-4xl text-fg">99.5%</p>
                 <p className="mt-1 text-[13px]">…and the code caught the other 0.5% anyway</p>
               </div>
+            </div>
+          </Frame>
+
+          {/* Sad hamster */}
+          <Frame className="rotate-2" note="goirl, july 2026">
+            <div className="bg-surface px-3 pt-3">
+              <p className="text-[15px] font-semibold leading-snug text-fg">
+                github: <span className="text-fg-2">&ldquo;no commits in 60 days, so I turned off your scheduled workflow&rdquo;</span>
+                <br />
+                my event scraper, silently:
+              </p>
+              <Image
+                src="/memes/sad-hamster.webp"
+                alt="A sad hamster with huge glossy eyes and a pink bow"
+                width={627}
+                height={720}
+                sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw"
+                className="mt-3 h-auto w-full"
+              />
             </div>
           </Frame>
 
@@ -131,6 +166,38 @@ export function MemeWall() {
               <p className="mt-3 flex gap-5 text-xs text-fg-3" aria-hidden>
                 <span>💬 20+</span><span>🔁 skip</span><span>♡ 75%</span>
               </p>
+            </div>
+          </Frame>
+
+          {/* Bear pup */}
+          <Frame className="-rotate-2" note="innovatex 4.0, 2 prototypes">
+            <div className="relative overflow-hidden bg-black">
+              <Image
+                src="/memes/bear-pup.webp"
+                alt="A fluffy dark bear-like puppy sitting up in some leaves, looking stunned"
+                width={332}
+                height={480}
+                sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw"
+                className="aspect-square w-full object-cover"
+              />
+              <Caption className="top-2">hour 8 of a</Caption>
+              <Caption className="bottom-2">9-hour hackathon</Caption>
+            </div>
+          </Frame>
+
+          {/* Smiling cat */}
+          <Frame className="rotate-1" note="quarry (a rare event)">
+            <div className="relative overflow-hidden bg-black">
+              <Image
+                src="/memes/smiling-cat.webp"
+                alt="A blurry close-up of a cat with a wide, smug smile"
+                width={719}
+                height={720}
+                sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw"
+                className="aspect-square w-full object-cover"
+              />
+              <Caption className="top-2">when all 68 tests</Caption>
+              <Caption className="bottom-2">pass first try</Caption>
             </div>
           </Frame>
 
