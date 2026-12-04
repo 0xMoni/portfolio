@@ -76,6 +76,18 @@ export function ScrapAbout() {
             </dl>
           </div>
 
+          {/* Suit cat, very serious */}
+          <figure className="wiggle absolute -bottom-6 right-0 z-20 w-28 -rotate-6 sm:w-32 md:-right-20 md:-bottom-24 md:w-36">
+            <Image
+              src="/memes/suit-cat.png"
+              alt="A kitten's head on a body in a black suit and tie, fingers steepled"
+              width={409}
+              height={520}
+              sizes="160px"
+              className="h-auto w-full drop-shadow-[0_10px_14px_rgb(0_0_0/0.25)]"
+            />
+            <figcaption className="font-hand mt-1 text-center text-xl leading-none text-fg md:text-2xl">professional mode: activated</figcaption>
+          </figure>
           <Star className="twinkle absolute -left-2 top-10 size-10 text-pink" />
           <Sparkle className="twinkle absolute bottom-6 right-0 size-8 text-lilac [animation-delay:.8s]" />
         </div>

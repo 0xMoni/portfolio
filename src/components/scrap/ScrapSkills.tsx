@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { achievements, contributions, skills } from "@/content/profile";
 import { Heart, Sparkle, Star } from "./Doodles";
@@ -95,7 +96,18 @@ export function ScrapWins() {
         </div>
 
         {pr && (
-          <div className="relative md:mt-20">
+          <div className="relative">
+            <figure className="wiggle mx-auto mb-10 w-64 rotate-2 md:w-72">
+              <Image
+                src="/memes/press-cat.png"
+                alt="A kitten behind a wall of press-conference microphones"
+                width={520}
+                height={385}
+                sizes="288px"
+                className="h-auto w-full drop-shadow-[0_10px_14px_rgb(0_0_0/0.25)]"
+              />
+              <figcaption className="font-hand -mt-1 text-center text-2xl text-fg">me at every demo</figcaption>
+            </figure>
             <p className="font-hand -rotate-3 text-4xl text-fg">open source receipt ↓</p>
             {/* Receipt */}
             <a
