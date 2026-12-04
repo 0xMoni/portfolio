@@ -41,7 +41,7 @@ export function ScrapHero() {
           {/* Cutout photo */}
           <div className="pointer-events-none relative z-10 mx-auto -mt-[9vw] w-[min(38vw,270px)] -rotate-2 md:-mt-[13rem]">
             <Image
-              src="/moni-full.png"
+              src="/moni-hero.png"
               alt={`Cut-out photo of ${profile.name} in a blue saree`}
               width={649}
               height={1609}
