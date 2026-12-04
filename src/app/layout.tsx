@@ -37,11 +37,11 @@ export const viewport: Viewport = {
 };
 
 /**
- * Runs before first paint: stored choice, else the OS preference. Prevents a
+ * Runs before first paint: stored choice, else light. Prevents a
  * flash of the wrong theme. `theme-ready` is added a frame later so the very
  * first paint doesn't animate.
  */
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}requestAnimationFrame(function(){document.documentElement.classList.add('theme-ready')})})()`;
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t='light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}requestAnimationFrame(function(){document.documentElement.classList.add('theme-ready')})})()`;
 
 const personJsonLd = {
   "@context": "https://schema.org",
@@ -56,7 +56,7 @@ const personJsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="dark" className={`${sans.variable} ${mono.variable} ${bubble.variable} ${hand.variable} ${serif.variable} antialiased`} suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={`${sans.variable} ${mono.variable} ${bubble.variable} ${hand.variable} ${serif.variable} antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />

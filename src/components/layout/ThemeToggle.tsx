@@ -20,7 +20,7 @@ function subscribe(cb: () => void) {
  * before first paint. This button only flips it and remembers the choice.
  */
 export function ThemeToggle() {
-  const theme = useSyncExternalStore(subscribe, read, () => "dark" as Theme);
+  const theme = useSyncExternalStore(subscribe, read, () => "light" as Theme);
   const next: Theme = theme === "dark" ? "light" : "dark";
 
   function toggle() {
