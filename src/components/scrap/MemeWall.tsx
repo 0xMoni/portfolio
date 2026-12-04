@@ -109,16 +109,19 @@ export function MemeWall() {
                 <br />
                 capitalism, but make it attendance 💅
               </p>
-              {/* Attached image, like a real post: the top of the actual UniTrack app */}
-              <div className="mt-3 overflow-hidden rounded-xl border border-line">
-                <Image
-                  src="/projects/unitrack/signin-mobile.webp"
-                  alt="The UniTrack app: Track attendance from your college ERP, know which classes you can safely skip, get alerts when you're at risk"
-                  width={780}
-                  height={1688}
-                  sizes="(min-width: 1024px) 320px, (min-width: 640px) 42vw, 85vw"
-                  className="aspect-[780/700] w-full object-cover object-top"
-                />
+              {/* Attached media, like a real post */}
+              <div className="mt-3 overflow-hidden rounded-xl border border-line bg-black">
+                <video
+                  className="aspect-square w-full object-cover"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  poster="/memes/money-cat.jpg"
+                  aria-label="A cat operating a money-counting machine full of banknotes"
+                >
+                  <source src="/memes/money-cat.mp4" type="video/mp4" />
+                </video>
               </div>
               <p className="mt-3 flex gap-5 text-xs text-fg-3" aria-hidden>
                 <span>💬 20+</span><span>🔁 skip</span><span>♡ 75%</span>

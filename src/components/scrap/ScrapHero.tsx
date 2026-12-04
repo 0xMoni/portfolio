@@ -39,14 +39,14 @@ export function ScrapHero() {
           </h1>
 
           {/* Cutout photo */}
-          <div className="pointer-events-none relative z-10 mx-auto -mt-[9vw] w-[min(31vw,220px)] -rotate-2 md:-mt-[13rem]">
+          <div className="pointer-events-none relative z-10 mx-auto -mt-[9vw] w-[min(38vw,270px)] -rotate-2 md:-mt-[13rem]">
             <Image
               src="/moni-full.png"
               alt={`Cut-out photo of ${profile.name} in a blue saree`}
-              width={529}
+              width={649}
               height={1609}
               priority
-              sizes="(min-width: 768px) 220px, 31vw"
+              sizes="(min-width: 768px) 270px, 38vw"
               className="h-auto w-full drop-shadow-[0_18px_24px_rgb(60_30_40/0.25)]"
             />
           </div>
