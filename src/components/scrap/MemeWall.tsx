@@ -132,14 +132,17 @@ export function MemeWall() {
           {/* Bear pup */}
           <Frame className="-rotate-2" note="innovatex 4.0, 2 prototypes">
             <div className="relative overflow-hidden bg-black">
-              <Image
-                src="/memes/bear-pup.webp"
-                alt="A fluffy dark bear-like puppy sitting up in some leaves, looking stunned"
-                width={332}
-                height={480}
-                sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw"
+              <video
                 className="aspect-square w-full object-cover"
-              />
+                autoPlay
+                loop
+                muted
+                playsInline
+                poster="/memes/bear-pup.jpg"
+                aria-label="A fluffy dark bear-like puppy staring at the camera, then side-eyeing in disbelief"
+              >
+                <source src="/memes/bear-pup.mp4" type="video/mp4" />
+              </video>
               <Caption className="top-2">hour 8 of a</Caption>
               <Caption className="bottom-2">9-hour hackathon</Caption>
             </div>
