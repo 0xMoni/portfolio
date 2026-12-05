@@ -190,7 +190,7 @@ export const archive: ArchiveProject[] = [
     repo: "https://github.com/0xMoni/Fridge2Plate",
   },
   {
-    title: "Are You Shrimpin'?",
+    title: "Shrimpin",
     year: "2026",
     description: "In-browser posture detection with MediaPipe that calibrates to you and sounds an alert when you hunch.",
     stack: ["Python", "MediaPipe", "OpenCV", "JavaScript"],
